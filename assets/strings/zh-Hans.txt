@@ -1,0 +1,4 @@
+@format strings 1
+outfits.title = 衣柜
+outfits.worn = 穿戴中
+outfits.locked = 未解锁

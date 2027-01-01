@@ -1,0 +1,4 @@
+@format strings 1
+outfits.title = ワードローブ
+outfits.worn = 着用中
+outfits.locked = 未解放

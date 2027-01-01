@@ -1,0 +1,4 @@
+@format strings 1
+outfits.title = Guarda-roupa
+outfits.worn = Em uso
+outfits.locked = Bloqueado
