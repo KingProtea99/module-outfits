@@ -1,0 +1,14 @@
+# MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
+@format module 1
+name outfits
+version 0.1.0
+engine 0.9.74
+title Outfits
+summary Costumes by slot with colours, unlocks and saved looks
+category characters
+features Outfits written as text, no code | Slots and colour variants | Unlocks kept between matches | Saved looks
+summary.ko 슬롯별 의상, 색상, 해금, 저장한 코디
+features.ko 코드 없이 글로 쓰는 의상 | 부위 슬롯과 색상 | 매치를 넘어 남는 해금 | 코디 저장
+tags anime costume wardrobe multiplayer ui
+icon gameplay
+requires sim 0.1

@@ -1,0 +1,66 @@
+# MealKit UI (hand-written): the outfits to pick from (outfits module).
+#   use outfits modules/emotes/ui/wardrobe.ui
+# View model: outfits::WardrobeVm (modules/outfits/view/OutfitsView.h). Action: outfits.wear (the action's list index is the row).
+@format ui 1
+board wardrobe 1920 1080
+  navigation
+  frame window
+    pos 660 240
+    size 600 hug
+    constraints center center
+    visible open
+    layout column
+    gap 16
+    padding 28 32
+    fill #000000D0
+    radius 16
+    text title
+      size fill hug
+      key outfits.title
+      fontSize 36
+      color #FFFFFF
+    end
+    frame rows
+      size fill hug
+      layout column
+      gap 8
+      list rows
+      frame row
+        size fill 56
+        layout row
+        align center
+        gap 16
+        padding 0 16
+        fill #FFFFFF14
+        radius 10
+        button outfits.wear
+        on hover fill #FFFFFF28
+        on focus stroke 2 #FFD86A
+        text label
+          size fill hug
+          content {title}
+          fontSize 24
+          color #FFFFFF
+          when {locked} color #FFFFFF70
+        end
+        text slot
+          content {slot}
+          fontSize 20
+          color #FFFFFFB0
+        end
+        text wornMark
+          key outfits.worn
+          visible worn
+          fontSize 20
+          color #FFD27A
+        end
+        text lock
+          key outfits.locked
+          visible locked
+          fontSize 20
+          color #FF8A80
+        end
+      end
+    end
+  end
+end

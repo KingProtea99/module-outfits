@@ -1,0 +1,5 @@
+# Outfits module text (Korean).
+@format strings 1
+outfits.title = 옷장
+outfits.worn = 착용 중
+outfits.locked = 잠김

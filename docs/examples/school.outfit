@@ -1,0 +1,26 @@
+# Example outfits: copy to your project's assets/outfit/ and edit. (Kept under docs/ so a game does not read it by itself.)
+@format outfit 1
+
+outfit uniform
+  title School uniform
+  slot body
+  colors 3
+
+outfit hoodie
+  title Hoodie
+  slot body
+  colors 4
+
+outfit ribbon
+  title Ribbon
+  slot hair
+  colors 6
+
+outfit catears
+  title Cat ears
+  slot hair
+  locked yes
+
+outfit glasses
+  title Round glasses
+  slot face

@@ -1,0 +1,5 @@
+# Outfits module text. Read under the project's assets/strings/en.txt: a project line with the same key wins.
+@format strings 1
+outfits.title = Wardrobe
+outfits.worn = Worn
+outfits.locked = Locked
