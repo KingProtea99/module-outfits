@@ -1,0 +1,4 @@
+@format strings 1
+outfits.title = Garde-robe
+outfits.worn = Porté
+outfits.locked = Verrouillé

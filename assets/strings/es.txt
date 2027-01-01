@@ -1,0 +1,4 @@
+@format strings 1
+outfits.title = Vestuario
+outfits.worn = Puesto
+outfits.locked = Bloqueado
