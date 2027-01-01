@@ -2,7 +2,7 @@
 
 Costumes for anime-style characters: pieces worn by slot (body, hair, face), colour variants, pieces to unlock and three saved looks. You write the list as text; the module keeps what each player wears, so everyone sees the same.
 
-- Version 0.1.0, engine 0.9.74 or later, requires the `sim` engine module
+- Version 0.1.1, engine 0.9.74 or later, requires the `sim` engine module
 - State: `outfits::Wardrobe`, one per player
 - Code: `sim/Outfits.h` (rules and saving), `sim/OutfitSystem.cpp` (registered system), `view/OutfitsView.h` (screen), `editor/Demo.cpp` (demo in the editor)
 
@@ -48,6 +48,8 @@ order
 | Events | `worn`, `removed`, `unlocked`, `refused` (`from` picks an outfit) |
 | Actions | `wear`, `remove`, `unlock` (with an outfit), `color` (with an outfit, amount = colour from 1), `keep` and `dress` (amount = look 1 to 3) |
 
+**Respawns.** A component on `kind Pawn` belongs to one character: a character that respawns starts over. If your characters can fall or die, have the game declare a `Player` kind and put the system there (`kind Player` in game.compose). That takes a little code: `systems.setup(composition, {"Pawn", "Player"}, ...)`, `systems.place(state.parts, "Player", slot, tick)` for every player at match start and when one joins, and `mealkit::sim::Id<PlayerSlot>{slot, 1}` as the id for `systems.act`.
+
 ## From code
 
 ```cpp
@@ -62,8 +64,9 @@ Between matches, keep `outfits::save(slot.wardrobe, files.book)` in your save fi
 
 ## The screen
 
-`assets/ui/wardrobe.ui` lists the pieces. Fill it with `outfits::fill(vm, wardrobe, files, ctx.strings)`. The `outfits.wear` action's list index is the piece; send it to the simulation as a command (`mealkit::sim::sendCommand`).
+`assets/ui/wardrobe.ui` lists the pieces. Fill it with `outfits::fill(vm, wardrobe, files, ctx.strings)`. The `outfits.wear` action's list index is the piece; send it to the simulation as a command (`mealkit::sim::sendCommand`). The screen code takes the engine's strings, so include `mealkit/loc/Strings.h` there.
 
 ## Version history
 
+- 0.1.1: the docs say how to keep what a player has through a respawn, and what the screen code includes
 - 0.1.0: first version
