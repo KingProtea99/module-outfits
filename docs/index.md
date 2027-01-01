@@ -68,5 +68,6 @@ Between matches, keep `outfits::save(slot.wardrobe, files.book)` in your save fi
 
 ## Version history
 
+- 0.1.2: the game text in Japanese, Chinese (Simplified and Traditional), Spanish, French, German and Brazilian Portuguese (machine translated)
 - 0.1.1: the docs say how to keep what a player has through a respawn, and what the screen code includes
 - 0.1.0: first version
